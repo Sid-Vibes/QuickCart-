@@ -1,0 +1,71 @@
+# ==========================
+# Frontend (Vite + React)
+# ==========================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# Environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# ==========================
+# Backend (Spring Boot)
+# ==========================
+
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Environment files
+backend/.env
+
+# Logs
+backend/*.log
+backend/logs/
+
+# ==========================
+# IDE Files
+# ==========================
+
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# ==========================
+# OS Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Temporary Files
+# ==========================
+
+*.tmp
+*.temp
+*.swp
+
+# ==========================
+# Java
+# ==========================
+
+*.class
+
+# ==========================
+# Maven
+# ==========================
+
+.mvn/timing.properties
